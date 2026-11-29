@@ -6,13 +6,6 @@
 
 **Harman Deep Singh** · Frontend or full-stack engineer
 
-## Operating principles
-
-<pre><code>ROLE        = Frontend or full-stack engineer
-LOCATION    = Gwalior, Madhya Pradesh, India
-PUBLIC_REPOS = 19
-COMMUNITY   = 13 followers</code></pre>
-
 I'm a Computer Science graduate with a strong background in web development and a passion for building modern, user-focused web applications.
 
 ## Uptime in motion
